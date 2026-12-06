@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1045453359730",
+    "firebase_url": "https://gavea-252cd-default-rtdb.firebaseio.com",
+    "project_id": "gavea-252cd",
+    "storage_bucket": "gavea-252cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045453359730:android:7aa23ae5340b32775390eb",
+        "android_client_info": {
+          "package_name": "com.Healthtech.GaveaXR"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1045453359730-30fojc5hcffkuiru3rdu55k6m03dlmge.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.Healthtech.GaveaXR",
+            "certificate_hash": "bc14fb008cde49d95f0b02fd5d3e4e09354c4024"
+          }
+        },
+        {
+          "client_id": "1045453359730-4m86isgcm8e56lfo4742hv0ahb3oap4q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpniPWzYNTy0F1b9ETquWm7f72bUlslpg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1045453359730-4m86isgcm8e56lfo4742hv0ahb3oap4q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

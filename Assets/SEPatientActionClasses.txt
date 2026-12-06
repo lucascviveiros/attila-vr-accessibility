@@ -1,0 +1,41 @@
+Classes que estendem SEPatientAction:
+-------------------------------------
+Pulse.CDM.SEAcuteRespiratoryDistressSyndromeExacerbation
+Pulse.CDM.SEAcuteStress
+Pulse.CDM.SEAirwayObstruction
+Pulse.CDM.SEArrhythmia
+Pulse.CDM.SEAsthmaAttack
+Pulse.CDM.SEBrainInjury
+Pulse.CDM.SEBronchoconstriction
+Pulse.CDM.SECardiovascularMechanicsModification
+Pulse.CDM.SEChestCompression
+Pulse.CDM.SEChestCompressionAutomated
+Pulse.CDM.SEChestCompressionInstantaneous
+Pulse.CDM.SEChestOcclusiveDressing
+Pulse.CDM.SEChronicObstructivePulmonaryDiseaseExacerbation
+Pulse.CDM.SEConsciousRespiration
+Pulse.CDM.SEConsumeNutrients
+Pulse.CDM.SEDyspnea
+Pulse.CDM.SEExercise
+Pulse.CDM.SEHemorrhage
+Pulse.CDM.SEHemothorax
+Pulse.CDM.SEImpairedAlveolarExchangeExacerbation
+Pulse.CDM.SEIntubation
+Pulse.CDM.SEMechanicalVentilation
+Pulse.CDM.SENeedleDecompression
+Pulse.CDM.SEPericardialEffusion
+Pulse.CDM.SEPneumoniaExacerbation
+Pulse.CDM.SEPulmonaryShuntExacerbation
+Pulse.CDM.SERespiratoryFatigue
+Pulse.CDM.SERespiratoryMechanicsConfiguration
+Pulse.CDM.SERespiratoryMechanicsModification
+Pulse.CDM.SESubstanceBolus
+Pulse.CDM.SESubstanceCompoundInfusion
+Pulse.CDM.SESubstanceInfusion
+Pulse.CDM.SESupplementalOxygen
+Pulse.CDM.SETensionPneumothorax
+Pulse.CDM.SETubeThoracostomy
+Pulse.CDM.SEUrinate
+-------------------------------------
+Total de classes encontradas: 36
+Data: 10/07/2025 09:14:22

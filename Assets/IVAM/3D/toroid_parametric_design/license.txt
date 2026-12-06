@@ -1,0 +1,11 @@
+Model Information:
+* title:	Toroid parametric design
+* source:	https://sketchfab.com/3d-models/toroid-parametric-design-a9dde84422674d6d95fbea051bed912d
+* author:	TsintaLab (https://sketchfab.com/TsintaLab)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Toroid parametric design" (https://sketchfab.com/3d-models/toroid-parametric-design-a9dde84422674d6d95fbea051bed912d) by TsintaLab (https://sketchfab.com/TsintaLab) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

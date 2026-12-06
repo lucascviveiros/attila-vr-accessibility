@@ -1,0 +1,74 @@
+{
+ "DataRequest": [
+  {
+   "DecimalFormat": {
+    "Precision": 80
+   },
+   "PropertyName": "Weight",
+   "Unit": "kg"
+  },
+  {
+   "DecimalFormat": {
+    "Precision": 75
+   },
+   "PropertyName": "IdealBodyWeight",
+   "Unit": "kg"
+  },
+  {
+   "DecimalFormat": {
+    "Precision": 1800
+   },
+   "PropertyName": "BasalMetabolicRate",
+   "Unit": "kcal/day"
+  },
+  {
+   "DecimalFormat": {
+    "Precision": 5000
+   },
+   "PropertyName": "BloodVolumeBaseline",
+   "Unit": "mL"
+  },
+  {
+   "DecimalFormat": {
+    "Precision": 90
+   },
+   "PropertyName": "DiastolicArterialPressureBaseline",
+   "Unit": "mmHg"
+  },
+  {
+   "DecimalFormat": {
+    "Precision": 75
+   },
+   "PropertyName": "HeartRateBaseline",
+   "Unit": "1/min"
+  },
+  {
+   "DecimalFormat": {
+    "Precision": 110
+   },
+   "PropertyName": "MeanArterialPressureBaseline",
+   "Unit": "mmHg"
+  },
+  {
+   "DecimalFormat": {
+    "Precision": 16
+   },
+   "PropertyName": "RespirationRateBaseline",
+   "Unit": "1/min"
+  },
+  {
+   "DecimalFormat": {
+    "Precision": 150
+   },
+   "PropertyName": "SystolicArterialPressureBaseline",
+   "Unit": "mmHg"
+  },
+  {
+   "DecimalFormat": {
+    "Precision": 500
+   },
+   "PropertyName": "TidalVolumeBaseline",
+   "Unit": "mL"
+  }
+ ]
+}
